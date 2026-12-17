@@ -10,7 +10,7 @@ LINES = ['Formula: [Name] — noticed [specific trigger]. [Peer] got [number res
 
 
 def entry_text() -> str:
-    return "\n".join(LINES)
+    return chr(10).join(LINES)
 
 
 def main() -> None:
