@@ -1,6 +1,7 @@
 """Writes the single judged text for this make.fun entry: trigger, proof, two-line breakdown.
 
-Deterministic: every run writes the same bytes to /output/entry.txt.
+201 chars, 30 words (gate 280 chars). Deterministic: every run writes
+the same bytes to /output/entry.txt.
 """
 
 import pathlib
